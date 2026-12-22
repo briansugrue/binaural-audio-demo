@@ -4,7 +4,7 @@ A binaural (headphone) soundscape of the interior of an electric car driving thr
 
 **Use headphones.** The effect depends on binaural rendering and does not work over loudspeakers.
 
-[🎧 Listen to the demo: link to rendered audio or video]
+[🎧 Listen to the demo: [Final_Sound_Scene.wav](https://github.com/user-attachments/files/36707357/Final_Sound_Scene.wav)]
 
 ## What it does
 
