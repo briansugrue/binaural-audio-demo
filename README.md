@@ -38,7 +38,7 @@ BRIR_parse.mat       HRIRs used by spatialiseAudio and movingAudio
 2. Run `main_script.m`. It clears the workspace, adds `Functions/` and `Audio_Files/` to the path, and builds the scene.
 3. The audio plays back and is saved as `binaural_car_scene.wav`. Comment out the `audiowrite` (line 159) to play without saving.
 
-Requires [MATLAB version, plus any toolboxes e.g. Signal Processing Toolbox, or "base MATLAB only"].
+Requires: MATLAB R2025a or later
 
 ## Design notes
 
