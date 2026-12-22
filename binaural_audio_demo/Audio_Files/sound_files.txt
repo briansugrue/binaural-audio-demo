@@ -1,0 +1,35 @@
+Sounds taken from external sound libraries:
+
+
+"street_bicycle.wav" - Originally called "Bicycles - Bicycle passing on gravel, with some birdsong. (Model c. 1936.)"
+Source: https://sound-effects.bbcrewind.co.uk/search?q=bicycle&resultSize=30
+
+
+
+"overhead_plane.wav" - Originally called "Aircraft: Lightning Twin-jet Fighter - English Electric Lightning, exterior, plane passing over. (Jet engined fighter plane.)"
+Source: https://sound-effects.bbcrewind.co.uk/search?q=plane&resultSize=50
+
+
+
+"outdoor_chatter_1.wav" and "outdoor_chatter_2.wav" - Originally called "Mixed Outdoor Crowds - General chatter."
+Source: https://sound-effects.bbcrewind.co.uk/search?q=outdoor%20chatter
+
+
+
+"car_horn.wav" - Originally called "Cars: Horns - Renault 5 - car horn."
+Source: https://sound-effects.bbcrewind.co.uk/search?q=car%20horn
+
+
+"church_bell.wav" - Originally called "Copenhagen - Holmen's Church bell chimes 9"
+Source: https://sound-effects.bbcrewind.co.uk/search?q=church%20bell
+
+
+"brake.wav" - Originall called "carclutch2.wav"
+Source: https://freesound.org/people/j1987/sounds/123016/
+
+
+"indicator.wav" - Originally called "car indicator 2"
+Source: https://freesound.org/people/day-garwood/sounds/619267/
+
+"gas_pedal.wav" - Orginally called "Gas Pedal on 1979 Mercury Zephyr Sedan"
+Source: https://freesound.org/people/j_soundeffects/sounds/636003/
